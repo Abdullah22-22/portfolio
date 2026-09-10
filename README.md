@@ -19,8 +19,9 @@
 
 <br/><br/>
 
-<!-- ضع لقطة شاشة للموقع هنا / Add a screenshot of the site here -->
-<img src="public/assets/image/preview.png" alt="Portfolio preview" width="90%"/>
+<img src="public/assets/image/preview.png" alt="Portfolio — light theme" width="90%"/>
+
+
 
 </div>
 
