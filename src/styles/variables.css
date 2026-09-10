@@ -1,0 +1,34 @@
+:root {
+  --bg-color: #efefef;
+  --text-color: #1f1f1f;
+  --muted-text: #5d5d5d;
+  --card-color: #ffffff;
+  --border-color: #dddddd;
+
+  --sidebar-bg: #eab308;
+  --button-bg: #f4c21f;
+  --button-hover: #eab308;
+  --button-text: #111111;
+
+  --accent-color: #f4c21f;
+  --dark-block: #111111;
+
+  --sidebar-width: 300px;
+  --rail-space: 110px; /* room kept on the right for the icon rail */
+}
+
+body.dark {
+  --bg-color: #0f172a;
+  --text-color: #f8fafc;
+  --muted-text: #cbd5e1;
+  --card-color: #111827;
+  --border-color: #243041;
+
+  --sidebar-bg: #1d4ed8;
+  --button-bg: #60a5fa;
+  --button-hover: #3b82f6;
+  --button-text: #ffffff;
+
+  --accent-color: #60a5fa;
+  --dark-block: #111827;
+}

@@ -1,0 +1,16 @@
+.language-btn {
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.25s;
+}
+
+.language-btn:hover {
+  background: var(--button-hover);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,128 @@
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 26px;
+}
+
+.portfolio-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--dark-block);
+  aspect-ratio: 4 / 3;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Private repos have no screenshot, so the initials fill the frame instead. */
+.portfolio-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-size: clamp(48px, 8vw, 72px);
+  font-weight: 900;
+  color: var(--accent-color);
+  background: var(--dark-block);
+}
+
+.portfolio-card .overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 20px;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.15) 65%, transparent 100%);
+  opacity: 1;
+}
+
+/* Hover reveal is a desktop nicety; touch devices get it open by default. */
+@media (hover: hover) and (min-width: 768px) {
+  .portfolio-card .overlay {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .portfolio-card:hover .overlay,
+  .portfolio-card:focus-within .overlay {
+    opacity: 1;
+  }
+}
+
+.overlay h3 {
+  font-size: clamp(16px, 1.6vw, 20px);
+  font-weight: 900;
+}
+
+.overlay .type {
+  font-size: 13px;
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+.overlay .desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #e5e7eb;
+}
+
+.overlay .actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.overlay .actions a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.overlay .actions a:hover {
+  transform: translateY(-3px);
+}
+
+.overlay .private-note {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.portfolio-more {
+  margin-top: 30px;
+}
+
+.portfolio-more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border-radius: 30px;
+  background: var(--dark-block);
+  color: #fff;
+  font-weight: 800;
+  transition: 0.2s;
+}
+
+.portfolio-more a:hover {
+  transform: translateY(-2px);
+}

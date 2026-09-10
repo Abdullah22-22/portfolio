@@ -1,0 +1,36 @@
+const translationsSidebar = {
+  en: {
+    "sidebar.role": "Backend-Focused Full Stack Developer\nSoftware Engineering Student",
+    "nav.label": "Main navigation",
+    "nav.shortcuts": "Page shortcuts",
+    "nav.home": "Home",
+    "nav.about": "About Me",
+    "nav.resume": "Resume",
+    "nav.portfolio": "Portfolio",
+    "nav.contact": "Contact",
+    "nav.open": "Open menu",
+    "nav.close": "Close menu",
+    "nav.skip": "Skip to content",
+    "action.dark": "Dark",
+    "action.light": "Light",
+    "action.lang": "Vaihda suomeksi",
+  },
+  fi: {
+    "sidebar.role": "Backend-painotteinen Full Stack -kehittäjä\nOhjelmistotekniikan opiskelija",
+    "nav.label": "Päävalikko",
+    "nav.shortcuts": "Sivujen pikalinkit",
+    "nav.home": "Etusivu",
+    "nav.about": "Tietoa minusta",
+    "nav.resume": "Ansioluettelo",
+    "nav.portfolio": "Portfolio",
+    "nav.contact": "Yhteystiedot",
+    "nav.open": "Avaa valikko",
+    "nav.close": "Sulje valikko",
+    "nav.skip": "Siirry sisältöön",
+    "action.dark": "Tumma",
+    "action.light": "Vaalea",
+    "action.lang": "Switch to English",
+  },
+};
+
+export default translationsSidebar;

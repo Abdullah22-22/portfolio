@@ -1,0 +1,209 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(30px, 5vw, 60px);
+  padding: 70px var(--rail-space) 70px clamp(24px, 6vw, 90px);
+  background: var(--bg-color);
+  overflow: hidden;
+}
+
+.home-left {
+  flex: 1 1 420px;
+  max-width: 560px;
+}
+
+.home-hello {
+  color: var(--accent-color);
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+}
+
+.home-hello::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 90px;
+  height: 4px;
+  background: var(--accent-color);
+}
+
+.home-title {
+  font-size: clamp(38px, 6.5vw, 72px);
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  color: var(--text-color);
+}
+
+.home-title span {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--accent-color);
+}
+
+.home-role {
+  display: inline-block;
+  background: var(--accent-color);
+  color: #111111;
+  font-size: clamp(13px, 1.3vw, 16px);
+  font-weight: 900;
+  padding: 8px 14px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.home-place {
+  display: block;
+  color: var(--muted-text);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.home-text {
+  color: var(--muted-text);
+  line-height: 1.9;
+  font-size: clamp(15px, 1.3vw, 17px);
+  max-width: 52ch;
+  margin-bottom: 26px;
+}
+
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.home-about-btn,
+.home-project-btn {
+  display: inline-block;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 24px;
+  font-size: clamp(14px, 1.2vw, 16px);
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.home-about-btn {
+  background: #000000;
+  color: #ffffff;
+}
+
+.home-project-btn {
+  background: transparent;
+  color: var(--text-color);
+  border: 2px solid #000000;
+}
+
+body.dark .home-project-btn {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.home-about-btn:hover,
+.home-project-btn:hover {
+  transform: translateY(-2px);
+}
+
+.home-switches {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.home-right {
+  flex: 0 1 520px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  max-width: min(520px, 45vw);
+}
+
+.home-image {
+  width: 83%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.home-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The two rotating arcs behind the portrait. */
+.home-right::before,
+.home-right::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 4px solid transparent;
+  border-radius: 50%;
+  z-index: 1;
+  transform: rotate(18deg);
+}
+
+.home-right::before {
+  border-top-color: var(--accent-color);
+}
+
+.home-right::after {
+  border-bottom-color: var(--accent-color);
+}
+
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 80px 24px 110px;
+  }
+
+  .home-left {
+    flex: initial;
+    max-width: 100%;
+  }
+
+  .home-hello::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .home-text {
+    margin-inline: auto;
+  }
+
+  .home-buttons,
+  .home-switches {
+    justify-content: center;
+  }
+
+  .home-right {
+    order: -1;
+    flex: initial;
+    width: min(300px, 70vw);
+    max-width: none;
+  }
+
+  .home-right::before,
+  .home-right::after {
+    display: none;
+  }
+}

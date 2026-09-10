@@ -1,0 +1,62 @@
+{
+  "en": {
+    "education": [
+      {
+        "year": "2025 - PRESENT",
+        "title": "Software Engineering",
+        "org": "Metropolia University of Applied Sciences, Helsinki",
+        "text": "Studying software engineering with a focus on backend services, system design and modern web technologies."
+      },
+      {
+        "year": "2023 - 2025",
+        "title": "Vocational Studies in Programming",
+        "org": "Varia, Vantaa",
+        "text": "Two years of practical software development, finished with a professional certificate."
+      }
+    ],
+    "experience": [
+      {
+        "year": "2026 - PRESENT",
+        "title": "Building SplitPay",
+        "org": "Own FinTech project",
+        "text": "Designing a payment-splitting service on Open Banking APIs: Spring Boot backend, SQL schema, OAuth 2.0 bank connections, plus React and React Native clients."
+      },
+      {
+        "year": "2025",
+        "title": "Frontend / Mobile Developer Intern",
+        "org": "3-month internship",
+        "text": "Worked in TypeScript and React Native on a production mobile app and learned how a real team ships code together."
+      }
+    ]
+  },
+  "fi": {
+    "education": [
+      {
+        "year": "2025 - NYKYHETKI",
+        "title": "Ohjelmistotekniikka",
+        "org": "Metropolia Ammattikorkeakoulu, Helsinki",
+        "text": "Opiskelen ohjelmistotekniikkaa painottaen backend-palveluita, järjestelmäsuunnittelua ja moderneja web-teknologioita."
+      },
+      {
+        "year": "2023 - 2025",
+        "title": "Ohjelmoinnin ammatillinen koulutus",
+        "org": "Varia, Vantaa",
+        "text": "Kaksi vuotta käytännön ohjelmistokehitystä, päätteeksi ammatillinen tutkintotodistus."
+      }
+    ],
+    "experience": [
+      {
+        "year": "2024 - NYKYHETKI",
+        "title": "SplitPayn rakentaminen",
+        "org": "Oma FinTech-projekti",
+        "text": "Suunnittelen maksunjakopalvelua Open Banking -rajapintojen päälle: Spring Boot -backend, SQL-skeema, OAuth 2.0 -pankkiyhteydet sekä React- ja React Native -asiakkaat."
+      },
+      {
+        "year": "2025",
+        "title": "Frontend- / mobiilikehittäjän harjoittelu",
+        "org": "3 kuukauden harjoittelu",
+        "text": "Työskentelin TypeScriptillä ja React Nativella tuotannossa olevan mobiilisovelluksen parissa ja opin, miten oikea tiimi julkaisee koodia."
+      }
+    ]
+  }
+}

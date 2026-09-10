@@ -1,0 +1,18 @@
+{
+  "en": [
+    { "area": "JavaScript / TypeScript", "detail": "My most-used stack — Node.js, Express, React and React Native." },
+    { "area": "Java", "detail": "OOP and Spring Boot, the backend that SplitPay runs on." },
+    { "area": "Python", "detail": "Scripting, automation and web projects like the Flight Planning System." },
+    { "area": "Backend APIs", "detail": "REST design, authentication with JWT and OAuth 2.0, solid error handling." },
+    { "area": "Databases", "detail": "Schema design and queries in PostgreSQL and MySQL, documents in MongoDB." },
+    { "area": "FinTech", "detail": "Open Banking APIs, financial data handling and secure integrations." }
+  ],
+  "fi": [
+    { "area": "JavaScript / TypeScript", "detail": "Käytetyin pinoni — Node.js, Express, React ja React Native." },
+    { "area": "Java", "detail": "Olio-ohjelmointi ja Spring Boot, SplitPayn backendin perusta." },
+    { "area": "Python", "detail": "Skriptaus, automaatio ja web-projektit kuten Flight Planning System." },
+    { "area": "Backend-rajapinnat", "detail": "REST-suunnittelu, JWT- ja OAuth 2.0 -autentikointi, kunnollinen virheenkäsittely." },
+    { "area": "Tietokannat", "detail": "Skeemasuunnittelu ja kyselyt PostgreSQL:llä ja MySQL:llä, dokumentit MongoDB:ssä." },
+    { "area": "FinTech", "detail": "Open Banking -rajapinnat, talousdatan käsittely ja turvalliset integraatiot." }
+  ]
+}

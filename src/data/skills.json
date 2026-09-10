@@ -1,0 +1,56 @@
+{
+  "en": [
+    {
+      "id": "languages",
+      "title": "Languages",
+      "items": ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "items": ["Node.js", "Express", "Spring Boot", "REST APIs", "JWT", "OAuth 2.0"]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "items": ["PostgreSQL", "MySQL", "MongoDB", "Mongoose", "Prisma"]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend & Mobile",
+      "items": ["React", "React Native", "Expo", "Tailwind CSS", "Firebase"]
+    },
+    {
+      "id": "tools",
+      "title": "Tools & DevOps",
+      "items": ["Docker", "Git", "GitHub", "Linux", "Postman", "Vite"]
+    }
+  ],
+  "fi": [
+    {
+      "id": "languages",
+      "title": "Kielet",
+      "items": ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "items": ["Node.js", "Express", "Spring Boot", "REST-rajapinnat", "JWT", "OAuth 2.0"]
+    },
+    {
+      "id": "databases",
+      "title": "Tietokannat",
+      "items": ["PostgreSQL", "MySQL", "MongoDB", "Mongoose", "Prisma"]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend & mobiili",
+      "items": ["React", "React Native", "Expo", "Tailwind CSS", "Firebase"]
+    },
+    {
+      "id": "tools",
+      "title": "Työkalut & DevOps",
+      "items": ["Docker", "Git", "GitHub", "Linux", "Postman", "Vite"]
+    }
+  ]
+}

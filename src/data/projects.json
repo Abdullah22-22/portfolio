@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "id": "splitpay",
+      "image": null,
+      "initials": "SP",
+      "title": "SplitPay",
+      "type": "Java / Spring Boot / React Native",
+      "desc": "A FinTech project for splitting and settling shared payments on top of Open Banking APIs.",
+      "private": true,
+      "live": null,
+      "github": null
+    },
+    {
+      "id": "pilot",
+      "image": "/assets/image/pilot.png",
+      "initials": "PF",
+      "title": "Pilot Flight Planning System",
+      "type": "Python / HTML / CSS / JS",
+      "desc": "A planning tool that helps pilots calculate routes and prepare pre-flight data.",
+      "private": false,
+      "live": "https://pilot-flight-planning-system.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
+    },
+    {
+      "id": "wallet",
+      "image": "/assets/image/wallet01.png",
+      "initials": "MW",
+      "title": "Manage Wallet 0.1",
+      "type": "Full Stack / FinTech",
+      "desc": "A personal finance tracker where I worked out the data model behind SplitPay.",
+      "private": false,
+      "live": "https://mange-wallet-0-1.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/mange-wallet-0.1"
+    },
+   
+    {
+      "id": "crud",
+      "image": "/assets/image/CRUD.png",
+      "initials": "CR",
+      "title": "CRUD Project",
+      "type": "JavaScript / HTML",
+      "desc": "An early project building create, read, update and delete flows without a framework.",
+      "private": false,
+      "live": "https://crud-ten-black.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/crud"
+    }
+  ],
+  "fi": [
+    {
+      "id": "splitpay",
+      "image": null,
+      "initials": "SP",
+      "title": "SplitPay",
+      "type": "Java / Spring Boot / React Native",
+      "desc": "FinTech-projekti yhteisten maksujen jakamiseen Open Banking -rajapintojen päällä.",
+      "private": true,
+      "live": null,
+      "github": null
+    },
+    {
+      "id": "pilot",
+      "image": "/assets/image/pilot.png",
+      "initials": "PF",
+      "title": "Pilot Flight Planning System",
+      "type": "Python / HTML / CSS / JS",
+      "desc": "Työkalu, jolla lentäjät laskevat reittejä ja valmistelevat lentoa edeltävät tiedot.",
+      "private": false,
+      "live": "https://pilot-flight-planning-system.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
+    },
+    {
+      "id": "wallet",
+      "image": "/assets/image/wallet01.png",
+      "initials": "MW",
+      "title": "Manage Wallet 0.1",
+      "type": "Full Stack / FinTech",
+      "desc": "Talouden seurantasovellus, jossa rakensin SplitPayn taustalla olevan tietomallin.",
+      "private": false,
+      "live": "https://mange-wallet-0-1.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/mange-wallet-0.1"
+    },
+
+    {
+      "id": "crud",
+      "image": "/assets/image/CRUD.png",
+      "initials": "CR",
+      "title": "CRUD-projekti",
+      "type": "JavaScript / HTML",
+      "desc": "Varhainen projekti, jossa rakensin CRUD-toiminnot alusta asti ilman kehystä.",
+      "private": false,
+      "live": "https://crud-ten-black.vercel.app/",
+      "github": "https://github.com/Abdullah22-22/crud"
+    }
+  ]
+}
