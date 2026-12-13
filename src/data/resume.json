@@ -46,7 +46,7 @@
     ],
     "experience": [
       {
-        "year": "2024 - NYKYHETKI",
+        "year": "2026 - NYKYHETKI",
         "title": "SplitPayn rakentaminen",
         "org": "Oma FinTech-projekti",
         "text": "Suunnittelen maksunjakopalvelua Open Banking -rajapintojen päälle: Spring Boot -backend, SQL-skeema, OAuth 2.0 -pankkiyhteydet sekä React- ja React Native -asiakkaat."
