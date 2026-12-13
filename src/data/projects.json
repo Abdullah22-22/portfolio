@@ -12,6 +12,39 @@
       "github": null
     },
     {
+      "id": "pakettimies",
+      "image": null,
+      "initials": "PK",
+      "title": "Pakettimies",
+      "type": "Java / JavaFX / MariaDB / Jenkins / Docker / SonarQube",
+      "desc": "A team self-hosted package manager with secure login (PBKDF2), four interface languages and 196 tests, shipped as a Docker image.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/Package-manager"
+    },
+    {
+      "id": "mallplanner",
+      "image": null,
+      "initials": "MP",
+      "title": "MallPlanner",
+      "type": "Java / JavaFX / MariaDB / Jenkins / Docker",
+      "desc": "A team desktop app for planning mall floor space and estimating profit, with 45 JUnit tests, a Jenkins pipeline and Docker.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/MallPlanner"
+    },
+    {
+      "id": "govsim",
+      "image": null,
+      "initials": "GS",
+      "title": "GovSim",
+      "type": "Java / JavaFX / MySQL / AI",
+      "desc": "A team city-management game where an AI advisor (Groq) suggests decisions for dangerous events, backed by 115 unit tests.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/GovSim"
+    },
+    {
       "id": "pilot",
       "image": "/assets/image/pilot.png",
       "initials": "PF",
@@ -26,24 +59,12 @@
       "id": "wallet",
       "image": "/assets/image/wallet01.png",
       "initials": "MW",
-      "title": "Manage Wallet 0.1",
+      "title": "Manage Wallet",
       "type": "Full Stack / FinTech",
-      "desc": "A personal finance tracker where I worked out the data model behind SplitPay.",
+      "desc": "A team personal finance app on TrueLayer Open Banking (sandbox), where I worked out the data model behind SplitPay.",
       "private": false,
       "live": "https://mange-wallet-0-1.vercel.app/",
-      "github": "https://github.com/Abdullah22-22/mange-wallet-0.1"
-    },
-   
-    {
-      "id": "crud",
-      "image": "/assets/image/CRUD.png",
-      "initials": "CR",
-      "title": "CRUD Project",
-      "type": "JavaScript / HTML",
-      "desc": "An early project building create, read, update and delete flows without a framework.",
-      "private": false,
-      "live": "https://crud-ten-black.vercel.app/",
-      "github": "https://github.com/Abdullah22-22/crud"
+      "github": "https://github.com/Abdullah22-22/mange-wallet"
     }
   ],
   "fi": [
@@ -57,6 +78,39 @@
       "private": true,
       "live": null,
       "github": null
+    },
+    {
+      "id": "pakettimies",
+      "image": null,
+      "initials": "PK",
+      "title": "Pakettimies",
+      "type": "Java / JavaFX / MariaDB / Jenkins / Docker / SonarQube",
+      "desc": "Tiimin itse ylläpidettävä paketinhallintaohjelma: turvallinen kirjautuminen (PBKDF2), neljä käyttöliittymäkieltä ja 196 testiä. Julkaistu Docker-kuvana.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/Package-manager"
+    },
+    {
+      "id": "mallplanner",
+      "image": null,
+      "initials": "MP",
+      "title": "MallPlanner",
+      "type": "Java / JavaFX / MariaDB / Jenkins / Docker",
+      "desc": "Tiimin työpöytäsovellus kauppakeskuksen tilojen suunnitteluun ja tuoton arviointiin. Mukana 45 JUnit-testiä, Jenkins-putki ja Docker.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/MallPlanner"
+    },
+    {
+      "id": "govsim",
+      "image": null,
+      "initials": "GS",
+      "title": "GovSim",
+      "type": "Java / JavaFX / MySQL / AI",
+      "desc": "Tiimin kaupunginhallintapeli, jossa tekoälyneuvoja (Groq) ehdottaa päätöksiä vaarallisiin tapahtumiin. Mukana 115 yksikkötestiä.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/GovSim"
     },
     {
       "id": "pilot",
@@ -73,24 +127,12 @@
       "id": "wallet",
       "image": "/assets/image/wallet01.png",
       "initials": "MW",
-      "title": "Manage Wallet 0.1",
+      "title": "Manage Wallet",
       "type": "Full Stack / FinTech",
-      "desc": "Talouden seurantasovellus, jossa rakensin SplitPayn taustalla olevan tietomallin.",
+      "desc": "Tiimin henkilökohtaisen talouden sovellus TrueLayer Open Banking -rajapinnan (sandbox) päällä. Siinä suunnittelin SplitPayn tietomallin.",
       "private": false,
       "live": "https://mange-wallet-0-1.vercel.app/",
-      "github": "https://github.com/Abdullah22-22/mange-wallet-0.1"
-    },
-
-    {
-      "id": "crud",
-      "image": "/assets/image/CRUD.png",
-      "initials": "CR",
-      "title": "CRUD-projekti",
-      "type": "JavaScript / HTML",
-      "desc": "Varhainen projekti, jossa rakensin CRUD-toiminnot alusta asti ilman kehystä.",
-      "private": false,
-      "live": "https://crud-ten-black.vercel.app/",
-      "github": "https://github.com/Abdullah22-22/crud"
+      "github": "https://github.com/Abdullah22-22/mange-wallet"
     }
   ]
 }
