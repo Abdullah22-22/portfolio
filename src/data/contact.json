@@ -6,7 +6,7 @@
     "text": "I'm currently looking for an internship or a junior backend role in Finland. If you're hiring, or just want to talk about Open Banking, send me a message — I answer every one.",
     "note": "Some of my work sits in private repositories. If you're a company evaluating my skills, get in touch and I'll gladly walk you through the code.",
     "items": [
-      { "id": 1, "icon": "mail", "title": "Email", "value": "abdullahaltameemi28@gmail.com", "href": "mailto:abdullahaltameemi28@gmail.com" },
+      { "id": 1, "icon": "mail", "title": "Email", "value": "abdullahaltameemi.dev@gmail.com", "href": "mailto:abdullahaltameemi.dev@gmail.com" },
       { "id": 2, "icon": "linkedin", "title": "LinkedIn", "value": "abdullah-al-tameemi", "href": "https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/" },
       { "id": 3, "icon": "github", "title": "GitHub", "value": "Abdullah22-22", "href": "https://github.com/Abdullah22-22" },
       { "id": 4, "icon": "location", "title": "Based in", "value": "Helsinki, Finland", "href": null }
@@ -20,7 +20,7 @@
     "text": "Etsin tällä hetkellä harjoittelu- tai junior backend -paikkaa Suomesta. Jos rekrytoit tai haluat jutella Open Bankingista, laita viestiä — vastaan jokaiseen.",
     "note": "Osa töistäni on yksityisissä repositorioissa. Jos yrityksesi arvioi osaamistani, ota yhteyttä niin käyn koodin mielelläni kanssasi läpi.",
     "items": [
-      { "id": 1, "icon": "mail", "title": "Sähköposti", "value": "abdullahaltameemi28@gmail.com", "href": "mailto:abdullahaltameemi28@gmail.com" },
+      { "id": 1, "icon": "mail", "title": "Sähköposti", "value": "abdullahaltameemi.dev@gmail.com", "href": "mailto:abdullahaltameemi.dev@gmail.com" },
       { "id": 2, "icon": "linkedin", "title": "LinkedIn", "value": "abdullah-al-tameemi", "href": "https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/" },
       { "id": 3, "icon": "github", "title": "GitHub", "value": "Abdullah22-22", "href": "https://github.com/Abdullah22-22" },
       { "id": 4, "icon": "location", "title": "Sijainti", "value": "Helsinki, Suomi", "href": null }
