@@ -52,7 +52,7 @@
       "type": "Python / HTML / CSS / JS",
       "desc": "A planning tool that helps pilots calculate routes and prepare pre-flight data.",
       "private": false,
-      "live": "https://pilot-flight-planning-system.vercel.app/",
+      "live": null,
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
     },
     {
@@ -63,7 +63,7 @@
       "type": "Full Stack / FinTech",
       "desc": "A team personal finance app on TrueLayer Open Banking (sandbox), where I worked out the data model behind SplitPay.",
       "private": false,
-      "live": "https://mange-wallet-0-1.vercel.app/",
+      "live": null,
       "github": "https://github.com/Abdullah22-22/mange-wallet"
     }
   ],
@@ -120,7 +120,7 @@
       "type": "Python / HTML / CSS / JS",
       "desc": "Työkalu, jolla lentäjät laskevat reittejä ja valmistelevat lentoa edeltävät tiedot.",
       "private": false,
-      "live": "https://pilot-flight-planning-system.vercel.app/",
+      "live": null,
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
     },
     {
@@ -131,7 +131,7 @@
       "type": "Full Stack / FinTech",
       "desc": "Tiimin henkilökohtaisen talouden sovellus TrueLayer Open Banking -rajapinnan (sandbox) päällä. Siinä suunnittelin SplitPayn tietomallin.",
       "private": false,
-      "live": "https://mange-wallet-0-1.vercel.app/",
+      "live": null",
       "github": "https://github.com/Abdullah22-22/mange-wallet"
     }
   ]
