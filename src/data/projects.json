@@ -85,7 +85,7 @@
       "initials": "PK",
       "title": "Pakettimies",
       "type": "Java / JavaFX / MariaDB / Jenkins / Docker / SonarQube",
-      "desc": "Tiimin itse ylläpidettävä paketinhallintaohjelma: turvallinen kirjautuminen (PBKDF2), neljä käyttöliittymäkieltä ja 196 testiä. Julkaistu Docker-kuvana.",
+      "desc": "Tiimin itse ylläpidettävä paketinhallintaohjelma: turvallinen kirjautuminen (PBKDF2), neljä käyttöliittymäkieltä ja 219 testiä. Julkaistu Docker-kuvana.",
       "private": false,
       "live": null,
       "github": "https://github.com/Abdullah22-22/Package-manager"
