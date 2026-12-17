@@ -49,8 +49,8 @@
       "image": "/assets/image/pilot.png",
       "initials": "PF",
       "title": "Pilot Flight Planning System",
-      "type": "Python / HTML / CSS / JS",
-      "desc": "A planning tool that helps pilots calculate routes and prepare pre-flight data.",
+      "type": "Python / Flask / MySQL / JS",
+      "desc": "A flight simulation game with route planning: great-circle distances, automatic refuel stops and a real-time game loop.",
       "private": false,
       "live": null,
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
@@ -117,8 +117,8 @@
       "image": "/assets/image/pilot.png",
       "initials": "PF",
       "title": "Pilot Flight Planning System",
-      "type": "Python / HTML / CSS / JS",
-      "desc": "Työkalu, jolla lentäjät laskevat reittejä ja valmistelevat lentoa edeltävät tiedot.",
+      "type": "Python / Flask / MySQL / JS",
+      "desc": "Lentosimulaatiopeli reittisuunnittelulla: isoympyräetäisyydet, automaattiset tankkauspysähdykset ja reaaliaikainen pelisilmukka.",
       "private": false,
       "live": null,
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
