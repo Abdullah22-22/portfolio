@@ -131,7 +131,7 @@
       "type": "Full Stack / FinTech",
       "desc": "Tiimin henkilökohtaisen talouden sovellus TrueLayer Open Banking -rajapinnan (sandbox) päällä. Siinä suunnittelin SplitPayn tietomallin.",
       "private": false,
-      "live": null",
+      "live": null,
       "github": "https://github.com/Abdullah22-22/mange-wallet"
     }
   ]
