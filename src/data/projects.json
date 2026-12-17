@@ -17,7 +17,7 @@
       "initials": "PK",
       "title": "Pakettimies",
       "type": "Java / JavaFX / MariaDB / Jenkins / Docker / SonarQube",
-      "desc": "A team self-hosted package manager with secure login (PBKDF2), four interface languages and 219  tests, shipped as a Docker image.",
+      "desc": "A team self-hosted package manager with secure login (PBKDF2), four interface languages and 219 tests, shipped as a Docker image.",
       "private": false,
       "live": null,
       "github": "https://github.com/Abdullah22-22/Package-manager"
