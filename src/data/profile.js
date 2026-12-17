@@ -6,7 +6,7 @@ const profile = {
   githubHandle: "Abdullah22-22",
   linkedin: "https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/",
   linkedinHandle: "abdullah-al-tameemi",
-  repoCount: 19,
+  repoCount: 20,
 };
 
 export default profile;
