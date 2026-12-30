@@ -1,6 +1,17 @@
 {
   "en": [
     {
+      "id": "safedispatch",
+      "image": "/assets/image/safedispatch.png",
+      "initials": "SD",
+      "title": "SafeDispatch",
+      "type": "Python / pytest / Gemini API / GitHub Actions",
+      "desc": "Delivery robots on a map of Helsinki. A robot only gets an order if its battery can reach the pickup, the customer and a charger. An AI (Gemini) can choose the robot, but only from the safe options, and I measured it against a simple rule: it wasn't better. 155 tests, 99% coverage, CI.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/SafeDispatch"
+    },
+    {
       "id": "splitpay",
       "image": null,
       "initials": "SP",
@@ -49,10 +60,10 @@
       "image": "/assets/image/pilot.png",
       "initials": "PF",
       "title": "Pilot Flight Planning System",
-      "type": "Python / Flask / MySQL / JS",
-      "desc": "A flight simulation game with route planning: great-circle distances, automatic refuel stops and a real-time game loop.",
+      "type": "Python / Flask / SQLite / JS",
+      "desc": "A flight simulation game with route planning: great-circle distances, automatic refuel stops and a real-time game loop. 50 tests and CI.",
       "private": false,
-      "live": null,
+      "live": "https://pilot-flight-planning-system.vercel.app",
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
     },
     {
@@ -68,6 +79,17 @@
     }
   ],
   "fi": [
+    {
+      "id": "safedispatch",
+      "image": "/assets/image/safedispatch.png",
+      "initials": "SD",
+      "title": "SafeDispatch",
+      "type": "Python / pytest / Gemini API / GitHub Actions",
+      "desc": "Toimitusrobottien simulaatio Helsingin kartalla. Robotti saa tilauksen vain, jos akku riittää noutoon, asiakkaalle ja laturille. Tekoäly (Gemini) voi valita robotin vain turvallisista vaihtoehdoista, ja vertasin sitä yksinkertaiseen sääntöön: se ei ollut parempi. 155 testiä, 99 % kattavuus, CI.",
+      "private": false,
+      "live": null,
+      "github": "https://github.com/Abdullah22-22/SafeDispatch"
+    },
     {
       "id": "splitpay",
       "image": null,
@@ -117,10 +139,10 @@
       "image": "/assets/image/pilot.png",
       "initials": "PF",
       "title": "Pilot Flight Planning System",
-      "type": "Python / Flask / MySQL / JS",
-      "desc": "Lentosimulaatiopeli reittisuunnittelulla: isoympyräetäisyydet, automaattiset tankkauspysähdykset ja reaaliaikainen pelisilmukka.",
+      "type": "Python / Flask / SQLite / JS",
+      "desc": "Lentosimulaatiopeli reittisuunnittelulla: isoympyräetäisyydet, automaattiset tankkauspysähdykset ja reaaliaikainen pelisilmukka. 50 testiä ja CI.",
       "private": false,
-      "live": null,
+      "live": "https://pilot-flight-planning-system.vercel.app",
       "github": "https://github.com/Abdullah22-22/Pilot-Flight-Planning-System"
     },
     {
